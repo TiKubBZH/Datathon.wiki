@@ -39,4 +39,4 @@ Du 1er avril au 31 mai : Inscriptions
 Retrouvez toutes les informations détaillées et notamment les critères de sélection des projets dans le [règlement](https://atelier.bretagne.bzh/media/default/0001/01/09cbae85c0244e6930f0b3a3c42945fff7bc1c8b.pdf).
 Pour toute demande d'information complémentaire, merci de compléter le [formulaire](https://atelier.bretagne.bzh/contact).
 
-https://atelier.bretagne.bzh
+Pour candidatez : https://atelier.bretagne.bzh/consultation/test-datathon/presentation/presentation-datathon
